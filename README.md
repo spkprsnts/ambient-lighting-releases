@@ -6,6 +6,8 @@
 
 **[AmbientLighting.apk](https://github.com/spkprsnts/ambient-lighting-releases/releases/latest/download/AmbientLighting.apk)** — последняя версия.
 
+<img src="download-qr.png" width="240" alt="QR-код для скачивания">
+
 Все версии и списки изменений: [Releases](https://github.com/spkprsnts/ambient-lighting-releases/releases).
 
 ## Установка
